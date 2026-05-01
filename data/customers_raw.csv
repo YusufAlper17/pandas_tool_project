@@ -1,0 +1,359 @@
+customer_id,customer_name,email,age,gender,city,country,registration_date,loyalty_tier
+C0001,Fatma Yılmaz,fatma.yılmaz@example.com,40,,Istanbul,Türkiye,,Silver
+C0002,Burak Öztürk,BURAK.ÖZTÜRK@EXAMPLE.COM,33,female,istanbul,Turkey,25-10-2021,Platinum
+C0003,Fatma Yıldız,fatma.yıldız@example.com,42,,Eskisehir,TR,2022-03-31,
+C0004,MUSTAFA POLAT,mustafa.polat@example.com,53,female,ISTANBUL,TR,2020-08-11,Gold
+C0005,Mustafa Doğan,mustafa.doğan@example.com,32,Other, Istanbul ,TR,11/01/2019,Bronze
+C0006,Elif Yılmaz,elif.yılmaz@example.com,32,f,ISTANBUL,TR,05/20/2020,Silver
+C0007,Elif Polat,elif.polat@example.com,53,F,ISTANBUL,turkey,07/21/2019,Platinum
+C0008,Deniz Demir,deniz.demir@example.com,44,male,Izmir,turkey,15-04-2019,Platinum
+C0009,Ahmet Polat,ahmet.polat@example.com,29,Other,Konya,Türkiye,07/05/2021,Bronze
+C0010,Deniz Yıldız,deniz.yıldız@example.com,41,F,Konya,Türkiye,2020-09-13,Silver
+C0011,Ali Doğan,ali.doğan@example.com,29,female,izmir,Türkiye,03-04-2020,Platinum
+C0012,Fatma Şahin,fatma.şahin@example.com,29,female,istanbul,Türkiye,30/08/2018,Silver
+C0013,Hasan Doğan,hasan.doğan@example.com,37,m,ankara,TR ,04/22/2023,Platinum
+C0014,MURAT POLAT,murat.polat@example.com,12,f,ISTANBUL,TR ,2021-10-21,Silver
+C0015,Hasan Aydın,hasan.aydın@example.com,14,Male,Izmir,TR ,2018-03-02,Platinum
+C0016,  Mustafa Öztürk  ,mustafa.öztürk@example.com,28,Other,antalya,TR ,03/14/2021,Silver
+C0017,mustafa çelik,mustafa.çelik@example.com,22,Male,Istanbul,Türkiye,07/25/2018,Bronze
+C0018,Zeynep Demir,zeynep.demir@example.com,38,Other,ankara,TR,2018-06-12,Silver
+C0019,Hüseyin Şahin,hüseyin.şahin@example.com,24,F,istanbul,Türkiye,02/08/2018,Silver
+C0020,Selin Çelik,selin.çelik@example.com,18,F,Eskisehir,turkey,2021-05-24,Gold
+C0021,Fatma Demir,fatma.demir@example.com,52,M,istanbul,TR ,12/17/2020,Gold
+C0022,Mehmet Yılmaz,mehmet.yılmaz@example.com,32,Male,Bursa,Turkey,2018-02-09,Gold
+C0023,Cem Özdemir,cem.özdemir@example.com,35,female,Konya,Türkiye,05/01/2022,Platinum
+C0024,Deniz Polat,deniz.polat@example.com,17,m,Konya,turkey,12/04/2018,Gold
+C0025,Zeynep Polat,zeynep.polat@example.com,28,m,ankara,TR,04/06/2021,Bronze
+C0026,Hasan Yıldız,hasan.yıldız@example.com,36,M,istanbul,Türkiye,05/12/2020,Platinum
+C0027,Hatice Polat,hatice.polat@example.com,21,Female,ankara,TR ,unknown,Bronze
+C0028,Hüseyin Arslan,hüseyin.arslan@example.com,39,m,antalya,turkey,07-07-2022,
+C0029,Cem Çelik,cem.çelik@example.com,27,Other,izmir,turkey,08/12/2021,Bronze
+C0030,Emine Özdemir,emine.özdemir@example.com,31,,Gaziantep,Turkey,,Platinum
+C0031,Sevgi Doğan,sevgi.doğan@example.com,27,Other,izmir,Turkey,03/13/2019,
+C0032,Elif Demir,elif.demir@example.com,57,Male,Adana,TR ,12/18/2022,Platinum
+C0033,Hasan Şahin,hasan.şahin@example.com,34,Other,istanbul,turkey,16/03/2021,Silver
+C0034,Elif Öztürk,elif.öztürk@example.com,22,M,Gaziantep,Türkiye,04/27/2020,Platinum
+C0035,Kemal Yılmaz,kemal.yılmaz@example.com,44,M,Izmir,TR,06/22/2020,Platinum
+C0036,Zeynep Aydın,zeynep.aydın@example.com,20,M,Ankara,TR ,12/10/2018,Gold
+C0037,Mustafa Aydın,mustafa.aydın@example.com,37,female, Istanbul ,Turkey,unknown,Bronze
+C0038,ahmet şahin,ahmet.şahin@example.com,11,Male,Antalya,Türkiye,06/11/2020,Bronze
+C0039,zeynep çelik,zeynep.çelik@example.com,19,Female,istanbul,TR,13/06/2022,
+C0040,Fatma Arslan,fatma.arslan@example.com,37,f,Adana,turkey,09/17/2022,Platinum
+C0041,Zeynep Polat,zeynep.polat@example.com,43,F,Ankara,TR ,04-01-2021,Silver
+C0042,  Murat Arslan  ,murat.arslan@example.com,37,male,Bursa,Turkey,24-11-2020,
+C0043,Mustafa Demir,mustafa.demir@example.com,33,Female,Ankara,Türkiye,2023-01-10,Gold
+C0044,Kemal Özdemir,kemal.özdemir@example.com,31,F,Adana,Türkiye,26/10/2020,Silver
+C0045,Mustafa Şahin,mustafa.şahin@example.com,17,M,Adana,Türkiye,06-03-2020,Silver
+C0046,Hasan Yılmaz,hasan.yılmaz@example.com,26,Male,Istanbul,TR,20-02-2018,Platinum
+C0047,fatma demir,fatma.demir@example.com,29,m,Antalya,Türkiye,2021-05-29,
+C0048,Elif Özdemir,elif.özdemir@example.com,47,Female,Ankara,Turkey,2018-09-04,Silver
+C0049,Elif Kaya,elif.kaya@example.com,  ,male,Konya,Türkiye,03/04/2021,Silver
+C0050,Sevgi Demir,sevgi.demir@example.com,13,male,Adana,TR ,13-06-2021,Gold
+C0051,selin özdemir,SELIN.ÖZDEMIR@EXAMPLE.COM,38,,Antalya,Turkey,2020-10-22,Gold
+C0052,Cem Yılmaz,cem.yılmaz@example.com,30,m,ankara,TR,11/21/2022,Bronze
+C0053,Zeynep Yıldız,zeynep.yıldız@example.com,,m,Gaziantep,Türkiye,12-07-2021,Bronze
+C0054,Burak Aydın,burak.aydın@example.com,42,f,Eskisehir,TR ,13-04-2020,Bronze
+C0055,Ahmet Doğan,ahmet.doğan@example.com,47,Male,izmir,TR,04/10/2019,
+C0056,Hasan Öztürk,hasan.öztürk@example.com,46,m,ankara,Türkiye,13/09/2023,Gold
+C0057,Ahmet Çelik,ahmet.çelik@example.com,24,m,izmir,TR,07-06-2023,Silver
+C0058,Elif Arslan,elif.arslan@example.com,31,Male,izmir,Turkey,04/11/2022,Silver
+C0059,Selin Arslan,selin.arslan@example.com,,male,ankara,Türkiye,07/08/2022,Platinum
+C0060,Ayse Yıldız,ayse.yıldız@example.com,46,male, Istanbul ,Turkey,2018-05-28,Platinum
+C0061,Fatma Doğan,fatma.doğan@example.com,29,Female,Bursa,TR ,18-08-2018,
+C0062,Zeynep Kaya,zeynep.kaya@example.com,32,M,Eskisehir,TR ,08/09/2020,Gold
+C0063,BURAK KAYA,burak.kaya@example.com,21,m,Gaziantep,TR ,04-10-2022,Bronze
+C0064,Elif Öztürk,elif.öztürk@example.com,20,M,Eskisehir,Türkiye,2021-01-29,Platinum
+C0065,Emine Şahin,emine.şahin@example.com,44,male,Konya,TR ,2019-07-15,Bronze
+C0066,cem yıldız,cem.yıldız@example.com,51,Male,Ankara,TR ,26-06-2019,Gold
+C0067,hüseyin demir,hüseyin.demir@example.com,34,male,Bursa,Turkey,16-06-2022,Platinum
+C0068,Hatice Doğan,hatice.doğan@example.com,47,female,Eskisehir,Türkiye,2023-04-16,Silver
+C0069,Ayse Doğan,ayse.doğan@example.com,39,Other,ISTANBUL,TR ,05/31/2021,Platinum
+C0070,Hatice Doğan,hatice.doğan@example.com,27,male,Istanbul,TR,02/10/2019,Silver
+C0071,Murat Aydın,murat.aydın@example.com,39,F,Gaziantep,TR ,2022-01-09,Bronze
+C0072,Mustafa Doğan,mustafa.doğan@example.com,53,, Istanbul ,turkey,2020-04-20,Gold
+C0073,ALI ARSLAN,ali.arslan@example.com,34,Male,Istanbul,TR,23/10/2020,Silver
+C0074,CEM YILDIZ,cem.yıldız@example.com,53,Other,Antalya,Turkey,2019-04-11,Platinum
+C0075,selin şahin,selin.şahin@example.com,3,m,Izmir,Turkey,2023-02-20,Platinum
+C0076,Murat Demir,murat.demir@example.com,44,f,Bursa,Türkiye,08/24/2021,Platinum
+C0077,Fatma Polat,fatma.polat@example.com,36,m,Adana,Turkey,07/24/2020,Gold
+C0078,Sevgi Yıldız,sevgi.yıldız@example.com,31,Male,Bursa,Turkey,01/17/2019,
+C0079,Burak Özdemir,burak.özdemir@example.com,36,,Bursa,turkey,30-07-2018,Silver
+C0080,Kemal Şahin,kemal.şahin@example.com,11,male,Istanbul,turkey,2022-10-24,Gold
+C0081,Emine Yıldız,emine.yıldız@example.com,32,m,izmir,TR,2018-05-06,Silver
+C0082,Hatice Çelik,hatice.çelik@example.com,39,f,Antalya,TR ,2018-07-23,Platinum
+C0083,Hasan Şahin,hasan.şahin@example.com,52,M,Istanbul,turkey,2021-06-17,Gold
+C0084,Mustafa Kaya,mustafa.kaya@example.com,28,female,istanbul,TR ,22/12/2023,Bronze
+C0085,sevgi yılmaz,  ,25,Male,Konya,Türkiye,07-09-2022,Platinum
+C0086,Hatice Demir,hatice.demir@example.com,28,Other,antalya,Turkey,22/10/2021,
+C0087,Selin Şahin,selin.şahin@example.com,45,F,ISTANBUL,TR ,23-08-2019,Platinum
+C0088,Cem Arslan,cem.arslan@example.com,38,male,Konya,TR,18/07/2021,
+C0089,Mehmet Yıldız,mehmet.yıldız@example.com,28,M,izmir,Türkiye,01/05/2019,Silver
+C0090,Hüseyin Arslan,hüseyin.arslan@example.com,41,f,Bursa,Türkiye,12/12/2018,
+C0091,Zeynep Yıldız,zeynep.yıldız@example.com,36,m,Ankara,TR,2021-10-02,
+C0092,ALI YILDIZ,ali.yıldız@example.com,46,male,Bursa,TR ,25/05/2022,Gold
+C0093,Ali Doğan,ali.doğan@example.com,26,Female,ankara,TR ,  ,Silver
+C0094,Elif Kaya,elif.kaya@example.com,31,,ISTANBUL,Türkiye,2023-11-27,Platinum
+C0095,Ali Kaya,ali.kaya@example.com,30,f, Istanbul ,Türkiye,01/02/2022,Silver
+C0096,Emine Aydın,emine.aydın@example.com,17,,ISTANBUL,TR,04/14/2022,Bronze
+C0097,Kemal Yıldız,kemal.yıldız@example.com,38,m,istanbul,turkey,01/22/2021,Platinum
+C0098,Hatice Yılmaz,hatice.yılmaz@example.com,38,Male,ISTANBUL,Turkey,2021-07-29,Gold
+C0099,Kemal Polat,kemal.polat@example.com,,male,istanbul,Turkey,09/05/2019,Silver
+C0100,Sevgi Doğan,  ,unknown,Female,Antalya,TR ,17/09/2020,Silver
+C0101,ayse özdemir,ayse.özdemir@example.com,18,m,ankara,TR,03/25/2018,Bronze
+C0102,Hatice Demir,hatice.demir@example.com,29,Male,Gaziantep,TR ,01-07-2018,Platinum
+C0103,ZEYNEP KAYA,zeynep.kaya@example.com,30,male,Bursa,TR ,29/06/2018,
+C0104,KEMAL ÇELIK,kemal.çelik@example.com,25,m,Eskisehir,TR ,15-07-2018,Platinum
+C0105,İbrahim Yıldız,i̇brahim.yıldız@example.com,33,Male,Bursa,TR,2022-10-05,Gold
+C0106,Fatma Demir,fatma.demir@example.com,39,,Izmir,TR,2023-01-06,Bronze
+C0107,Ayse Doğan,ayse.doğan@example.com,57,female,ankara,TR ,2022-11-30,
+C0108,Mehmet Arslan,mehmet.arslan@example.com,37,F,Istanbul,turkey,02/12/2022,Platinum
+C0109,Selin Öztürk,selin.öztürk@example.com,38,f,ISTANBUL,TR ,05/07/2023,Bronze
+C0110,hüseyin doğan,hüseyin.doğan@example.com,34,Female,Konya,turkey,15-12-2019,Silver
+C0111,Kemal Yılmaz,kemal.yılmaz@example.com,11,f,Bursa,TR ,27-09-2018,Platinum
+C0112,Cem Demir,cem.demir@example.com,34,M,Gaziantep,Turkey,16/01/2020,
+C0113,Ali Çelik,ali.çelik@example.com,35,male,ISTANBUL,TR,20-11-2018,
+C0114,Burak Demir,,64,,Ankara,turkey,2021-10-14,
+C0115,Sevgi Arslan,sevgi.arslan@example.com,32,Male,izmir,TR ,22-07-2022,Platinum
+C0116,Murat Şahin,murat.şahin@example.com,38,F,ankara,turkey,22/06/2022,Platinum
+C0117,Fatma Çelik,fatma.çelik@example.com,34,Female,Konya,turkey,17-10-2019,Platinum
+C0118,  Selin Aydın  ,selin.aydın@example.com,20,,Eskisehir,TR ,31-05-2020,Gold
+C0119,Burak Yılmaz,burak.yılmaz@example.com,48,Other,Ankara,Turkey,2022-06-29,Platinum
+C0120,Selin Aydın,selin.aydın@example.com,44,female,Konya,turkey,02-06-2022,Silver
+C0121,deniz özdemir,DENIZ.ÖZDEMIR@EXAMPLE.COM,44,Male,ankara,Türkiye,10/29/2023,Gold
+C0122,Zeynep Öztürk,zeynep.öztürk@example.com,24,F,Izmir,Türkiye,05/12/2021,Gold
+C0123,Ahmet Arslan,ahmet.arslan@example.com,51,m,ISTANBUL,turkey,22/05/2023,Bronze
+C0124,cem polat,cem.polat@example.com,18,M,Adana,turkey,08/08/2022,
+C0125,Mustafa Özdemir,mustafa.özdemir@example.com,42,male,Antalya,TR ,03-11-2021,Silver
+C0126,Elif Çelik,elif.çelik@example.com,61,male,Ankara,Turkey,26-06-2023,
+C0127,Burak Öztürk,burak.öztürk@example.com,23,f, Istanbul ,turkey,20-11-2018,
+C0128,Hasan Özdemir,hasan.özdemir@example.com,28,m,ankara,TR ,16/12/2023,Bronze
+C0129,Ali Yılmaz,ali.yılmaz@example.com,36,F,antalya,Türkiye,27-03-2020,Silver
+C0130,Burak Polat,burak.polat@example.com,28,male,Eskisehir,Turkey,05/29/2018,Bronze
+C0131,Emine Arslan,emine.arslan@example.com,16,female,ISTANBUL,TR ,07/04/2019,Gold
+C0132,Zeynep Yılmaz,zeynep.yılmaz@example.com,35,F,ISTANBUL,turkey,07/19/2022,Platinum
+C0133,HÜSEYIN ŞAHIN,hüseyin.şahin@example.com,22,male,antalya,TR,12-09-2021,Silver
+C0134,Mehmet Doğan,mehmet.doğan@example.com,40,female,Antalya,turkey,2021-06-27,Silver
+C0135,Ali Aydın,ali.aydın@example.com,23,F,Bursa,TR ,13/06/2020,
+C0136,Hatice Demir,hatice.demir@example.com,53,Female,Adana,Türkiye,05-11-2019,Platinum
+C0137,ayse özdemir,ayse.özdemir@example.com,25,M,Adana,turkey,09-03-2023,
+C0138,Ayse Yılmaz,ayse.yılmaz@example.com,31,Male,Konya,TR ,2023-04-18,Gold
+C0139,İbrahim Aydın,i̇brahim.aydın@example.com,44,Other,ISTANBUL,turkey,2021-11-25,Bronze
+C0140,Ahmet Çelik,ahmet.çelik@example.com,20,F,Istanbul,TR ,28-09-2019,
+C0141,  Ahmet Şahin  ,ahmet.şahin@example.com,37,M,ISTANBUL,Türkiye,07/01/2018,Gold
+C0142,Elif Polat,elif.polat@example.com,50,Other,Antalya,turkey,06/11/2023,Platinum
+C0143,BURAK AYDIN,burak.aydın@example.com,15,male,Izmir,turkey,19-11-2023,
+C0144,Kemal Şahin,kemal.şahin@example.com,37,female,antalya,Turkey,03/09/2022,Platinum
+C0145,Hatice Demir,hatice.demir@example.com,,female,Ankara,Turkey,10/02/2020,Silver
+C0146,Mustafa Polat,mustafa.polat@example.com,44,Other,antalya,TR,07-09-2020,Gold
+C0147,Hasan Yıldız,hasan.yıldız@example.com,20,Female,Adana,turkey,12-04-2020,Bronze
+C0148,Hasan Özdemir,hasan.özdemir@example.com,19,female,Ankara,TR ,10/03/2020,Platinum
+C0149,Murat Kaya,murat.kaya@example.com,41,M,Konya,Turkey,2018-08-29,Platinum
+C0150,  Ali Doğan  ,ali.doğan@example.com,38,M,Istanbul,Türkiye,unknown,Gold
+C0151,BURAK ÇELIK,burak.çelik@example.com,38,Female, Istanbul ,Türkiye,2020-01-05,
+C0152,Hasan Yıldız,hasan.yıldız@example.com,39,M,istanbul,TR ,14-07-2020,Platinum
+C0153,İbrahim Özdemir,i̇brahim.özdemir@example.com,26,Female, Istanbul ,Türkiye,2021-09-18,Platinum
+C0154,Hasan Yılmaz,hasan.yılmaz@example.com,37,m,Eskisehir,Turkey,2021-07-12,Gold
+C0155,Zeynep Arslan,zeynep.arslan@example.com,38,M,istanbul,TR ,2019-07-28,Silver
+C0156,Ayse Yıldız,ayse.yıldız@example.com,26,m,Izmir,turkey,01/20/2023,
+C0157,İbrahim Demir,i̇brahim.demir@example.com,57,M,Ankara,TR ,09/24/2019,Gold
+C0158,Hasan Demir,N/A,  ,m,Konya,Turkey,17-01-2019,
+C0159,Elif Arslan,elif.arslan@example.com,20,F,ankara,TR,11/16/2019,Silver
+C0160,Kemal Arslan,KEMAL.ARSLAN@EXAMPLE.COM,42,,ISTANBUL,TR,06-04-2022,Gold
+C0161,Deniz Polat,deniz.polat@example.com,23,m,ankara,Turkey,05/07/2023,
+C0162,Mustafa Arslan,MUSTAFA.ARSLAN@EXAMPLE.COM,44,F,Gaziantep,TR ,05/08/2020,Platinum
+C0163,Ali Doğan,ali.doğan@example.com,48,m,Bursa,Turkey,05/17/2023,Gold
+C0164,burak arslan,burak.arslan@example.com,25,m,istanbul,Turkey,07/01/2018,Bronze
+C0165,Hasan Şahin,,46,male,Izmir,Turkey,12/08/2023,Bronze
+C0166,Ali Yıldız,ali.yıldız@example.com,39,F,Istanbul,TR,28-01-2023,Bronze
+C0167,Zeynep Polat,zeynep.polat@example.com,44,m,Istanbul,Türkiye,18/07/2022,Silver
+C0168,murat arslan,murat.arslan@example.com,57,female,ankara,turkey,2018-09-14,Platinum
+C0169,Fatma Çelik,fatma.çelik@example.com,32,Male,Gaziantep,TR,13-04-2019,
+C0170,Cem Demir,cem.demir@example.com,25,m,ISTANBUL,TR ,05/11/2022,
+C0171,Zeynep Özdemir,zeynep.özdemir@example.com,24,Other,Bursa,TR ,02/09/2018,Platinum
+C0172,Kemal Öztürk,kemal.öztürk@example.com,25,f,Antalya,TR ,14-05-2018,
+C0173,Selin Demir,selin.demir@example.com,34,Female,Ankara,Turkey,13/12/2022,Platinum
+C0174,hasan yıldız,hasan.yıldız@example.com,39,m,ISTANBUL,Türkiye,09-05-2020,Silver
+C0175,Mustafa Şahin,mustafa.şahin@example.com,38,Other,Eskisehir,Turkey,13-04-2021,Silver
+C0176,Sevgi Yılmaz,sevgi.yılmaz@example.com,44,male,antalya,TR ,10/10/2020,Platinum
+C0177,Murat Demir,murat.demir@example.com,35,M,Gaziantep,Turkey,02/20/2022,Platinum
+C0178,Hatice Demir,hatice.demir@example.com,52,f,Konya,TR,07-03-2021,Bronze
+C0179,  Mehmet Demir  ,mehmet.demir@example.com,31,male,ISTANBUL,TR,19/10/2022,Bronze
+C0180,HATICE ÇELIK,hatice.çelik@example.com,67,F,Istanbul,turkey,05/06/2021,Platinum
+C0181,Ayse Kaya,AYSE.KAYA@EXAMPLE.COM,42,F,Adana,Turkey,26/09/2022,Bronze
+C0182,Hüseyin Yıldız,NULL,24,Male,izmir,TR,2019-08-09,Silver
+C0183,Ali Öztürk,ali.öztürk@example.com,22,Male, Istanbul ,TR,22-04-2022,Bronze
+C0184,Elif Özdemir,elif.özdemir@example.com,40,m,Ankara,Turkey,20/05/2021,Silver
+C0185,Kemal Öztürk,kemal.öztürk@example.com,32,m,ankara,Türkiye,20/07/2021,Silver
+C0186,KEMAL DEMIR,kemal.demir@example.com,,m,Izmir,TR ,19-06-2022,Bronze
+C0187,Burak Özdemir,burak.özdemir@example.com,40,F,Ankara,TR ,08/31/2021,Silver
+C0188,MEHMET ŞAHIN,mehmet.şahin@example.com,34,M,ISTANBUL,TR ,20/06/2021,Gold
+C0189,Selin Özdemir,selin.özdemir@example.com,24,Other,istanbul,TR,2019-04-29,
+C0190,Ayse Aydın,ayse.aydın@example.com,16,M,Gaziantep,Turkey,2019-02-26,Silver
+C0191,Mehmet Aydın,mehmet.aydın@example.com,29,female,Ankara,Turkey,14/09/2022,
+C0192,Hatice Demir,hatice.demir@example.com,45,male,ankara,Turkey,10/10/2018,
+C0193,Murat Yılmaz,murat.yılmaz@example.com,37,Female,ISTANBUL,Turkey,14/07/2023,Platinum
+C0194,Ahmet Şahin,AHMET.ŞAHIN@EXAMPLE.COM,20,Female,Izmir,TR ,22-03-2022,Bronze
+C0195,ali polat,ali.polat@example.com,37,F,Bursa,turkey,03/06/2022,Platinum
+C0196,Ayse Arslan,ayse.arslan@example.com,39,F, Istanbul ,turkey,29-05-2022,
+C0197,Fatma Kaya,fatma.kaya@example.com,24,F,ISTANBUL,TR,26-01-2023,
+C0198,Mehmet Şahin,mehmet.şahin@example.com,36,m,Gaziantep,TR ,09-05-2021,
+C0199,BURAK ŞAHIN,burak.şahin@example.com,35,female,antalya,Turkey,10/09/2018,
+C0200,cem çelik,cem.çelik@example.com,21,female,istanbul,Turkey,2019-06-12,Platinum
+C0201,Mehmet Kaya,mehmet.kaya@example.com,39,f,Eskisehir,turkey,20/12/2021,Bronze
+C0202,Deniz Arslan,deniz.arslan@example.com,41,Other, Istanbul ,Türkiye,18/04/2022,Bronze
+C0203,İbrahim Polat,i̇brahim.polat@example.com,47,male,Istanbul,TR ,2020-01-07,
+C0204,Hatice Arslan,hatice.arslan@example.com,47,m,ankara,turkey,18/08/2018,Silver
+C0205,Elif Arslan,elif.arslan@example.com,18,f,Bursa,TR,06/08/2019,Silver
+C0206,KEMAL YILMAZ,kemal.yılmaz@example.com,23,Male,ankara,turkey,03-01-2018,Gold
+C0207,Mehmet Yılmaz,mehmet.yılmaz@example.com,41,,istanbul,TR,25-10-2018,Gold
+C0208,Hüseyin Kaya,hüseyin.kaya@example.com,41,m,Ankara,TR,01/01/2022,Silver
+C0209,ZEYNEP POLAT,zeynep.polat@example.com,41,, Istanbul ,Türkiye,13/05/2018,Bronze
+C0210,kemal kaya,kemal.kaya@example.com,81,Female,Adana,Turkey,30-12-2018,Gold
+C0211,hasan demir,hasan.demir@example.com,41,m,istanbul,TR ,08/23/2022,
+C0212,  Elif Kaya  ,ELIF.KAYA@EXAMPLE.COM,48,F,Bursa,Turkey,01/11/2021,Gold
+C0213,Deniz Arslan,deniz.arslan@example.com,46,m,Adana,Türkiye,2018-08-08,
+C0214,  Hasan Doğan  ,hasan.doğan@example.com,42,,izmir,turkey,2022-01-17,Bronze
+C0215,Ahmet Şahin,ahmet.şahin@example.com,31,Male,ankara,TR ,27-06-2023,Gold
+C0216,ZEYNEP AYDIN,zeynep.aydın@example.com,44,F,antalya,TR,10/09/2018,
+C0217,sevgi arslan,sevgi.arslan@example.com,25,M,Bursa,Türkiye,29/04/2023,
+C0218,Cem Doğan,cem.doğan@example.com,32,m, Istanbul ,turkey,17/05/2020,
+C0219,Hasan Yıldız,NULL,29,,Antalya,Türkiye,02/05/2021,Platinum
+C0220,Fatma Öztürk,fatma.öztürk@example.com,35,m,Ankara,TR ,18-02-2019,Platinum
+C0221,Cem Arslan,cem.arslan@example.com,62,f,Eskisehir,TR,10-06-2022,Gold
+C0222,Ahmet Yıldız,ahmet.yıldız@example.com,12,female,Ankara,TR ,22/07/2020,
+C0223,Ayse Şahin,ayse.şahin@example.com,43,m,ISTANBUL,Türkiye,19/08/2018,
+C0224,Ahmet Kaya,ahmet.kaya@example.com,15,m,antalya,Turkey,26-03-2020,Bronze
+C0225,Elif Yıldız,elif.yıldız@example.com,29,Male,Gaziantep,Türkiye,2020-11-25,Silver
+C0226,Elif Doğan,elif.doğan@example.com,48,,Konya,Turkey,02/06/2018,Silver
+C0227,Hasan Arslan,hasan.arslan@example.com,35,Other,Gaziantep,Türkiye,11/29/2021,Platinum
+C0228,CEM DEMIR,cem.demir@example.com,22,female,Ankara,TR,03-03-2021,Gold
+C0229,Hasan Doğan,hasan.doğan@example.com,26,f,Ankara,TR,14-07-2022,Platinum
+C0230,İbrahim Öztürk,i̇brahim.öztürk@example.com,43,Other,Ankara,turkey,12/30/2023,
+C0231,ZEYNEP ÇELIK,zeynep.çelik@example.com,26,Female,Adana,TR,20-01-2020,Platinum
+C0232,Hüseyin Yıldız,hüseyin.yıldız@example.com,37,m,Bursa,TR,10/19/2018,Platinum
+C0233,Mehmet Kaya,mehmet.kaya@example.com,35,Male,ankara,Turkey,19/07/2021,Bronze
+C0234,Murat Çelik,murat.çelik@example.com,27,f,Izmir,Turkey,06/15/2019,Bronze
+C0235,Burak Şahin,burak.şahin@example.com,,Male,istanbul,TR ,16/10/2020,
+C0236,Cem Çelik,cem.çelik@example.com,42,female,Eskisehir,TR ,10/15/2021,Gold
+C0237,Mustafa Kaya,mustafa.kaya@example.com,10,M,Izmir,TR,31/03/2018,
+C0238,deniz yılmaz,deniz.yılmaz@example.com,37,male,izmir,turkey,04/20/2019,Silver
+C0239,Ahmet Çelik,ahmet.çelik@example.com,27,f, Istanbul ,Türkiye,2019-03-06,Silver
+C0240,Hasan Özdemir,,45,F,Gaziantep,Türkiye,23-05-2023,Platinum
+C0241,ali demir,ali.demir@example.com,25,Male,Gaziantep,Turkey,14-02-2023,Gold
+C0242,Hatice Doğan,hatice.doğan@example.com,33,,Ankara,Turkey,30-11-2019,Gold
+C0243,Hüseyin Kaya,hüseyin.kaya@example.com,41,M,Gaziantep,turkey,24/09/2022,Bronze
+C0244,Sevgi Arslan,sevgi.arslan@example.com,45,m,izmir,Turkey,06/20/2019,Bronze
+C0245,Hasan Doğan,hasan.doğan@example.com,20,f,ankara,TR ,2021-10-17,Silver
+C0246,BURAK ARSLAN,burak.arslan@example.com,30,Female,ankara,TR,24/07/2023,Bronze
+C0247,Selin Şahin,selin.şahin@example.com,29,f,Adana,Turkey,12/27/2018,Bronze
+C0248,İBRAHIM ÖZTÜRK,i̇brahim.öztürk@example.com,27,female,ankara,Turkey,01/06/2021,Silver
+C0249,Murat Yıldız,murat.yıldız@example.com,56,male,Bursa,Türkiye,2020-06-27,Gold
+C0250,Fatma Yılmaz,fatma.yılmaz@example.com,39,Female,izmir,turkey,13/03/2020,Gold
+C0251,FATMA ÖZTÜRK,fatma.öztürk@example.com,19,Male,izmir,Turkey,01/20/2023,
+C0252,Mehmet Özdemir,mehmet.özdemir@example.com,46,,Eskisehir,TR,13/12/2019,
+C0253,İbrahim Öztürk,i̇brahim.öztürk@example.com,60,Other,Ankara,Türkiye,29/01/2023,Gold
+C0254,Burak Doğan,burak.doğan@example.com,47,Other,izmir,Türkiye,30-12-2019,
+C0255,Sevgi Doğan,sevgi.doğan@example.com,16,Female,Ankara,turkey,04/14/2018,Gold
+C0256,Hasan Kaya,hasan.kaya@example.com,29,Female,Bursa,TR,24/02/2019,Bronze
+C0257,İbrahim Öztürk,i̇brahim.öztürk@example.com,50,female,Konya,Türkiye,04/11/2020,
+C0258,Deniz Şahin,deniz.şahin@example.com,26,Other,Ankara,turkey,2019-12-13,Silver
+C0259,CEM ÇELIK,cem.çelik@example.com,  ,female,istanbul,TR,28-07-2018,
+C0260,Elif Kaya,elif.kaya@example.com,44,,Bursa,TR ,23-05-2020,
+C0261,Ahmet Demir,ahmet.demir@example.com,23,m,Ankara,Türkiye,08/07/2021,Gold
+C0262,Ahmet Özdemir,ahmet.özdemir@example.com,34,Male,Konya,Türkiye,28-02-2020,
+C0263,AHMET DOĞAN,ahmet.doğan@example.com,-3,m,antalya,Turkey,2022-10-04,Silver
+C0264,ahmet aydın,ahmet.aydın@example.com,22,f,antalya,TR ,16/10/2018,Platinum
+C0265,  Hüseyin Yılmaz  ,hüseyin.yılmaz@example.com,31,male,Konya,TR,2018-07-06,
+C0266,Ayse Çelik,ayse.çelik@example.com,20,male,antalya,turkey,07/13/2019,Gold
+C0267,Hatice Yılmaz,HATICE.YILMAZ@EXAMPLE.COM,54,female, Istanbul ,TR ,15-12-2018,
+C0268,Ali Kaya,ali.kaya@example.com,17,F,Ankara,Turkey,08/11/2018,Silver
+C0269,Cem Aydın,cem.aydın@example.com,29,male,Adana,Türkiye,03-03-2020,Silver
+C0270,Cem Arslan,CEM.ARSLAN@EXAMPLE.COM,36,female,Eskisehir,TR ,22-11-2022,Platinum
+C0271,Murat Yıldız,murat.yıldız@example.com,52,F,Adana,Turkey,28/07/2019,Bronze
+C0272,SELIN DOĞAN,selin.doğan@example.com,17,f,antalya,turkey,31-05-2018,Gold
+C0273,İbrahim Şahin,i̇brahim.şahin@example.com,48,,antalya,turkey,2022-01-30,
+C0274,Ali Aydın,ali.aydın@example.com,35,F,Ankara,TR,2022-01-09,Silver
+C0275,Mehmet Doğan,mehmet.doğan@example.com,23,male,Gaziantep,TR,2021-08-20,
+C0276,Burak Arslan,burak.arslan@example.com,40,female,izmir,TR ,22/03/2022,
+C0277,Ahmet Özdemir,ahmet.özdemir@example.com,37,Female,Izmir,TR,07-10-2019,Bronze
+C0278,Kemal Doğan,kemal.doğan@example.com,27,,ISTANBUL,Turkey,22/10/2019,Silver
+C0279,Hasan Kaya,hasan.kaya@example.com,35,f,Gaziantep,TR ,2021-03-07,Silver
+C0280,Elif Öztürk,elif.öztürk@example.com,30,m,Izmir,turkey,11/04/2021,Bronze
+C0281,Ahmet Şahin,ahmet.şahin@example.com,36,,Bursa,Turkey,2018-06-09,Platinum
+C0282,selin öztürk,selin.öztürk@example.com,42,,istanbul,TR ,11-04-2022,Silver
+C0283,Hasan Aydın,hasan.aydın@example.com,54,M,Izmir,turkey,2018-01-23,Gold
+C0284,Sevgi Yıldız,sevgi.yıldız@example.com,20,Other,izmir,turkey,02/02/2021,Gold
+C0285,Burak Özdemir,burak.özdemir@example.com,60,Male,istanbul,turkey,03/05/2019,
+C0286,İbrahim Yıldız,i̇brahim.yıldız@example.com,11,F,istanbul,TR,09/01/2019,Silver
+C0287,Hatice Demir,hatice.demir@example.com,33,Female,Gaziantep,Türkiye,24/08/2018,Gold
+C0288,Mustafa Yılmaz,mustafa.yılmaz@example.com,42,m,ankara,TR ,02/01/2018,Platinum
+C0289,Cem Şahin,cem.şahin@example.com,38,, Istanbul ,TR ,26-11-2021,Platinum
+C0290,Cem Yılmaz,cem.yılmaz@example.com,27,,Ankara,TR ,04-10-2023,Platinum
+C0291,Cem Aydın,cem.aydın@example.com,32,Female,antalya,turkey,04/23/2018,Gold
+C0292,sevgi yıldız,sevgi.yıldız@example.com,29,female,ankara,turkey,2021-11-01,
+C0293,Hasan Kaya,hasan.kaya@example.com,27,,ankara,turkey,23/12/2020,Bronze
+C0294,Fatma Demir,fatma.demir@example.com,45,,Gaziantep,TR,30-05-2023,Platinum
+C0295,Zeynep Özdemir,zeynep.özdemir@example.com,39,Male,izmir,Turkey,14-05-2018,
+C0296,murat yıldız,murat.yıldız@example.com,26,f,Antalya,TR,29/11/2020,Gold
+C0297,Zeynep Aydın,zeynep.aydın@example.com,45,Female,Bursa,TR ,22/06/2019,Platinum
+C0298,Mustafa Kaya,MUSTAFA.KAYA@EXAMPLE.COM,38,Other,Gaziantep,Türkiye,19-10-2023,Bronze
+C0299,i̇brahim demir,i̇brahim.demir@example.com,44,Other,Eskisehir,TR,17-01-2023,Gold
+C0300,Ahmet Öztürk,ahmet.öztürk@example.com,42,f,Konya,TR ,16-12-2019,Bronze
+C0301,İbrahim Arslan,i̇brahim.arslan@example.com,25,female,ankara,TR,2022-07-16,Gold
+C0302,Deniz Doğan,deniz.doğan@example.com,28,Male,Adana,turkey,01/19/2023,Gold
+C0303,Ayse Şahin,ayse.şahin@example.com,N/A,F,antalya,TR ,2023-11-17,Gold
+C0304,Elif Şahin,elif.şahin@example.com,  ,male,Bursa,TR ,08/25/2021,Silver
+C0305,Burak Kaya,burak.kaya@example.com,34,Female,Konya,Turkey,27-12-2023,Platinum
+C0306,  Emine Yıldız  ,emine.yıldız@example.com,36,f,Konya,TR ,03/20/2021,Gold
+C0307,Ahmet Öztürk,ahmet.öztürk@example.com,50,m,Gaziantep,TR ,11/26/2022,Silver
+C0308,Hasan Demir,hasan.demir@example.com,27,Male,ISTANBUL,TR,12-03-2021,Bronze
+C0309,Murat Arslan,murat.arslan@example.com,41,Male,Adana,TR ,01/04/2018,Bronze
+C0310,Elif Demir,elif.demir@example.com,32,Male,Istanbul,TR,2023-03-15,Platinum
+C0311,Ayse Özdemir,ayse.özdemir@example.com,32,M, Istanbul ,TR ,10/16/2020,Bronze
+C0312,Selin Doğan,selin.doğan@example.com,48,Female,ankara,Turkey,2018-06-22,Silver
+C0313,Fatma Şahin,fatma.şahin@example.com,44,,ISTANBUL,TR,2018-02-06,Bronze
+C0314,Elif Kaya,elif.kaya@example.com,44,Male,izmir,turkey,27/12/2021,Gold
+C0315,Burak Doğan,burak.doğan@example.com,50,f,Bursa,TR,06-07-2019,
+C0316,Kemal Şahin,kemal.şahin@example.com,35,male,Bursa,TR,2019-10-19,Platinum
+C0317,Ahmet Doğan,ahmet.doğan@example.com,43,m, Istanbul ,Türkiye,2021-08-06,Platinum
+C0318,Burak Kaya,burak.kaya@example.com,31,f, Istanbul ,Turkey,16/06/2019,Bronze
+C0319,Cem Doğan,cem.doğan@example.com,38,f,Eskisehir,Turkey,2018-10-18,Platinum
+C0320,Mehmet Yıldız,mehmet.yıldız@example.com,33,F, Istanbul ,Türkiye,2020-12-24,Bronze
+C0321,Fatma Polat,fatma.polat@example.com,36,f,Adana,TR ,2022-08-28,Bronze
+C0322,Zeynep Kaya,zeynep.kaya@example.com,42,m,Gaziantep,TR,14-07-2021,
+C0323,Elif Arslan,elif.arslan@example.com,25,,Istanbul,Türkiye,2022-06-15,Silver
+C0324,Emine Yılmaz,EMINE.YILMAZ@EXAMPLE.COM,60,Male,ISTANBUL,TR,04/02/2021,Gold
+C0325,Cem Şahin,cem.şahin@example.com,22,,Gaziantep,Turkey,08/22/2021,
+C0326,Emine Yılmaz,emine.yılmaz@example.com,20,Female,Adana,Türkiye,11/14/2022,Bronze
+C0327,i̇brahim yılmaz,i̇brahim.yılmaz@example.com,48,m,izmir,Türkiye,23/06/2020,
+C0328,Selin Demir,selin.demir@example.com,44,m,Konya,turkey,07/21/2018,Silver
+C0329,Kemal Özdemir,kemal.özdemir@example.com,42,,istanbul,Turkey,2020-09-19,Platinum
+C0330,Sevgi Yıldız,SEVGI.YILDIZ@EXAMPLE.COM,42,Female, Istanbul ,TR,17/12/2022,Silver
+C0331,Ayse Demir,ayse.demir@example.com,34,female, Istanbul ,Türkiye,2021-11-07,Silver
+C0332,Mustafa Özdemir,mustafa.özdemir@example.com,24,M,Ankara,turkey,03/17/2018,Bronze
+C0333,Emine Şahin,emine.şahin@example.com,999,m,Bursa,Turkey,NULL,Gold
+C0334,Kemal Arslan,kemal.arslan@example.com,,Male,Istanbul,TR,09-12-2023,Gold
+C0335,Hatice Doğan,hatice.doğan@example.com,46,Female,ISTANBUL,TR,2022-05-05,Platinum
+C0336,Ali Demir,ali.demir@example.com,33,female,izmir,Türkiye,09/18/2019,Silver
+C0337,Mustafa Doğan,mustafa.doğan@example.com,25,Male,antalya,Türkiye,16/11/2023,Silver
+C0338,Hüseyin Demir,hüseyin.demir@example.com,31,male,ISTANBUL,turkey,07/29/2021,Bronze
+C0339,ALI KAYA,,39,f,ISTANBUL,Türkiye,03/08/2020,
+C0340,Kemal Polat,kemal.polat@example.com,28,Female,Adana,turkey,2022-08-01,Silver
+C0341,Ayse Kaya,ayse.kaya@example.com,25,m,Adana,TR,10/07/2020,Platinum
+C0342,Deniz Polat,deniz.polat@example.com,37,Other,Izmir,Turkey,2023-02-15,
+C0343,İbrahim Özdemir,i̇brahim.özdemir@example.com,37,M,Adana,Türkiye,03/17/2021,Silver
+C0344,Murat Doğan,murat.doğan@example.com,28,Male,izmir,Türkiye,07/09/2019,Silver
+C0345,Murat Demir,murat.demir@example.com,29,m,Adana,Türkiye,04/13/2019,
+C0346,zeynep öztürk,zeynep.öztürk@example.com,37,M,Izmir,TR,07/09/2019,Gold
+C0347,Murat Çelik,murat.çelik@example.com,17,M,Antalya,TR ,02/22/2023,Silver
+C0348,Mustafa Arslan,mustafa.arslan@example.com,220,female,Istanbul,turkey,2020-04-30,Bronze
+C0349,  Cem Arslan  ,cem.arslan@example.com,26,M,istanbul,TR,12/28/2019,Gold
+C0350,Hatice Öztürk,hatice.öztürk@example.com,32,Female,Antalya,Turkey,29-01-2021,Bronze
+C0158,Hasan Demir,N/A,  ,m,Konya,Turkey,17-01-2019,
+C0342,Deniz Polat,deniz.polat@example.com,37,Other,Izmir,Turkey,2023-02-15,
+C0316,Kemal Şahin,kemal.şahin@example.com,35,male,Bursa,TR,2019-10-19,Platinum
+C0235,Burak Şahin,burak.şahin@example.com,,Male,istanbul,TR ,16/10/2020,
+C0156,Ayse Yıldız,ayse.yıldız@example.com,26,m,Izmir,turkey,01/20/2023,
+C0275,Mehmet Doğan,mehmet.doğan@example.com,23,male,Gaziantep,TR,2021-08-20,
+C0305,Burak Kaya,burak.kaya@example.com,34,Female,Konya,Turkey,27-12-2023,Platinum
+C0228,CEM DEMIR,cem.demir@example.com,22,female,Ankara,TR,03-03-2021,Gold

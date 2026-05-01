@@ -1,0 +1,14 @@
+services:
+  pandas-etl:
+    build: .
+    image: pandas-etl-demo:latest
+    container_name: pandas-etl-demo
+    ports:
+      - "8888:8888"
+    volumes:
+      - ./notebooks:/workspace/notebooks
+      - ./data:/workspace/data
+      - ./output:/workspace/output
+    environment:
+      JUPYTER_TOKEN: pandas-etl-demo
+    restart: unless-stopped

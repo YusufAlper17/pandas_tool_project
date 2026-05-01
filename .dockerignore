@@ -1,0 +1,18 @@
+# Smaller build context + faster `docker compose build`.
+# Only what the Dockerfile COPYs needs to be present; the rest is omitted.
+
+.git/
+.DS_Store
+
+# Python / local
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Not copied into the image (see Dockerfile); volumes provide output at runtime
+docs/
+output/
+
+# README / notes — not needed inside the image
+*.md
